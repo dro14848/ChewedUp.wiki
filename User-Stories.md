@@ -1,8 +1,8 @@
-#Welcome to the ChewedUp wiki!
+# Welcome to the ChewedUp wiki!
 
-#User Stories
+# User Stories
 
-##Sign Up
+## Sign Up
 As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
 When I'm on the /signup page:
 I would like to be able to enter my email and preferred password on a clearly laid out form.
@@ -12,7 +12,7 @@ When I enter invalid data on the sign-up form:
 I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
 So that I can try again without needing to refill forms I entered valid data into.
 
-##Log in
+## Log in
 As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
 When I'm on the /login page:
 I would like to be able to enter my email and password on a clearly laid out form.
@@ -22,20 +22,20 @@ When I enter invalid data on the log-up form:
 I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
 So that I can try again without needing to refill forms I entered valid data into.
 
-##Demo User
+## Demo User
 As an unregistered and unauthorized user, I would like an easy to find and clear button on both the /signup and /login pages to allow me to visit the site as a guest without signing up or logging in.
 When I'm on either the /signup or /login pages:
 I can click on a Demo User button to log me in and allow me access as a normal user.
 So that I can test the site's features and functionality without needing to stop and enter credentials.
 
 
-##Log Out
+## Log Out
 As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
 While on any page of the site:
 I can log out of my account and be redirected to a page displaying recent FauxTweets.
 So that I can easily log out to keep my information secure.
 
-#Chewed Up
+## Chewed Up
 
 ## Create a pet profile
 as a logged in user, I want to create a profile for my pet
@@ -72,28 +72,28 @@ GET /api/users/pet-profile
 ##Create pet profile
 POST /api/users/new-pet
 
-##Edit pet profile
+# Edit pet profile
 PUT /api/users/:petId
 
-##Delete pet profile
+# Delete pet profile
  DLETE /api/users/:petId
 
 
-## View Toys
-#all toys
+# View Toys
+all toys
 GET /api/products
 
-#Toy detail page
+Toy detail page
 GET /api/products/:productId
 
-##Reviews
-#Get reviews of toy
+#Reviews
+Get reviews of toy
 GET api/products/:productId/reviews
 
-#add toy review
+add toy review
 POST api/products/:productId/reviews
 
-#delete Review
+delete Review
 DELETE api/products/:productsId/:reviewId
 
 #Shopping Cart
