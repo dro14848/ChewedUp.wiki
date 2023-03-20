@@ -64,8 +64,6 @@ I would like to update an order if its possible, maybe remove an item or update 
 # Search
 TBA
 
-#SCHEMA
-![Screenshot 2023-03-20 at 4 31 15 PM](https://user-images.githubusercontent.com/63083824/226459023-d1eb6c44-a2f7-4dce-be72-a0b69ea04fe6.png)
 
 #BACKEND ROUTES
 ##Pet Profiles
