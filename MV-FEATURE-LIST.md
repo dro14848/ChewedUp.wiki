@@ -27,9 +27,6 @@ users will be able to Search the store for chew toys!
 if a product does not exits, user will be showing a page that says no products found,
 if a product does exists, users will be shown a page with all products matching the search
 
-# Reviews (3/4)
-each product will have reviews from other users and the rating on reviews, users will be able to add or delete a review for a product
-
 
 # orders BONUS (PARTIAL)
 Users will be able to see all past orders with information on each other
