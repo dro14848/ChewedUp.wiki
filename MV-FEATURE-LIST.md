@@ -8,7 +8,7 @@ Users can't use certain features without logging in (like creating a pet profile
 Logged in users are directed to their profile page which displays their pet profile
 Logged out users are directed to the home page displaying all products that are for sale
 
-#2  Pet Profiles
+# 2  Pet Profiles
 Logged in users can create a pet profile for each of their current pets
 Pet profiles can be updated with dog breed, age.
 Logged in users will also be able to delete a pet profile.
