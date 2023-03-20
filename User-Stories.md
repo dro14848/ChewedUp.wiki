@@ -1,6 +1,6 @@
-#Welcome to the ChewedUp wiki!
+# Welcome to the ChewedUp wiki!
 
-#User Stories
+# User Stories
 
 ##Sign Up
 As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
@@ -96,17 +96,19 @@ POST api/products/:productId/reviews
 #delete Review
 DELETE api/products/:productsId/:reviewId
 
-##Shopping Cart
-# Create a new shopping cart
+#Shopping Cart
+
+Create a new shopping cart
 POST api/cart
 
-#Add items to shopping cart
+Add items to shopping cart
 POST /api/cart/:cartId
 
-#Edit cart items 
+#dit cart items 
 PUT /api/cart/:cartId
 
 #Orders
+
 See all place orders
 GET /api/orders/
 
