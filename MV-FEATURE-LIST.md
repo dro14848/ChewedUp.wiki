@@ -1,14 +1,14 @@
 ## FEATURE LIST
 ChewedUp is an E-commerce website that sells Dog Chew toys, users are able to create a pet profile and shop for chew toys! Users are able to write reviews about products that have been purchased! 
 
-# 1 New User registrations
+#  New User registrations
 Users can sign up, log in, and log out.
 Users can use a demo login to try the site.
 Users can't use certain features without logging in (like creating a pet profile and posting reviews).
 Logged in users are directed to their profile page which displays their pet profile
 Logged out users are directed to the home page displaying all products that are for sale
 
-# 2  Pet Profiles
+#   Pet Profiles
 Logged in users can create a pet profile for each of their current pets
 Pet profiles can be updated with dog breed, age.
 Logged in users will also be able to delete a pet profile.
