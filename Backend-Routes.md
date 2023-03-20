@@ -48,6 +48,11 @@ POST /api/cart/:cartId
 #dit cart items 
 PUT /api/cart/:cartId
 
+#Search
+search the database for a product
+GET /api/search/:search
+
+#BONUS FEATURE
 #Orders
 
 See all place orders
