@@ -8,12 +8,12 @@ Users can't use certain features without logging in (like creating a pet profile
 Logged in users are directed to their profile page which displays their pet profile
 Logged out users are directed to the home page displaying all products that are for sale
 
-#   Pet Profiles
+#   Pet Profiles (FULL)
 Logged in users can create a pet profile for each of their current pets
 Pet profiles can be updated with dog breed, age.
 Logged in users will also be able to delete a pet profile.
 
-# Shopping Cart
+# Shopping Cart (FULL)
 users can add and remove items to their shopping cart
 users must be logged in to checkout and process with their order
 
@@ -25,10 +25,10 @@ if a product does exists, users will be shown a page with all products matching 
 # Reviews (PARTIAL)
 each product will have reviews from other users and the rating on reviews, users will be able to add or delete a review for a product
 
-# Products 
+# Products (PARTIAL)
 the website will have a list of all toys that are available for purchase on the website, each product will have an individual page that will have more details about the product listed, 
 
-# orders BONUS
+# orders BONUS (PARTIAL)
 Users will be able to see all past orders with information on each other
 Users will be able to update orders,such as shipping information or remove itmes
 Users will be able to Cancel orders as well
