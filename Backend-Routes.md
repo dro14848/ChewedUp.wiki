@@ -24,10 +24,10 @@ PUT /api/users/:petId
 all toys
 GET /api/products
 
-Toy detail page
+# Toy detail page
 GET /api/products/:productId
 
-#Reviews
+# Reviews
 Get reviews of toy
 GET api/products/:productId/reviews
 
@@ -37,7 +37,7 @@ POST api/products/:productId/reviews
 delete Review
 DELETE api/products/:productsId/:reviewId
 
-#Shopping Cart
+# Shopping Cart
 
 Create a new shopping cart
 POST api/cart
@@ -45,15 +45,15 @@ POST api/cart
 Add items to shopping cart
 POST /api/cart/:cartId
 
-#dit cart items 
+edit cart items 
 PUT /api/cart/:cartId
 
-#Search
+# Search
 search the database for a product
 GET /api/search/:search
 
-#BONUS FEATURE
-#Orders
+# BONUS FEATURE
+# Orders
 
 See all place orders
 GET /api/orders/
