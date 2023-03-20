@@ -17,11 +17,16 @@ Logged in users will also be able to delete a pet profile.
 users can add and remove items to their shopping cart
 users must be logged in to checkout and process with their order
 
-# Search
+# Search (PARTIAL)
 users will be able to Search the store for chew toys!
 if a product does not exits, user will be showing a page that says no products found,
 if a product does exists, users will be shown a page with all products matching the search
 
+# Reviews (PARTIAL)
+each product will have reviews from other users and the rating on reviews, users will be able to add or delete a review for a product
+
+# Products 
+the website will have a list of all toys that are available for purchase on the website, each product will have an individual page that will have more details about the product listed, 
 
 # orders BONUS
 Users will be able to see all past orders with information on each other
