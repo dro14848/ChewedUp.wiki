@@ -16,9 +16,9 @@ So that I can try again without needing to refill forms I entered valid data int
 As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
 When I'm on the /login page:
 I would like to be able to enter my email and password on a clearly laid out form.
-I would like the website to log me in upon successful completion of the lob-up form.
+I would like the website to log me in upon successful completion of the logg-in form.
 So that I can seamlessly access the site's functionality
-When I enter invalid data on the log-up form:
+When I enter invalid data on the log-in form:
 I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
 So that I can try again without needing to refill forms I entered valid data into.
 
@@ -32,14 +32,14 @@ So that I can test the site's features and functionality without needing to stop
 ## Log Out
 As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
 While on any page of the site:
-I can log out of my account and be redirected to a page displaying recent FauxTweets.
+I can log out of my account and be redirected to the home page displaying all the products for sale.
 So that I can easily log out to keep my information secure.
 
 ## Chewed Up
 
 ## Create a pet profile
 as a logged in user, I want to create a profile for my pet
-I want to be able to put what type of dog I have, and what breed is it
+I want to be able to put what type of dog I have, age, and what breed is it
 I also want to be able to create multiple pet profiles for each of my dogs
 I would like to edit the information about my pet, 
 I would like to delete my pet profile as well
